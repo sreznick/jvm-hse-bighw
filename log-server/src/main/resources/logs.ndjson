@@ -1,0 +1,6 @@
+{"id":1,"timestamp":"2026-11-06T12:00:00Z","level":"INFO","service":"billing","message":"Started","duration":0}
+{"id":2,"timestamp":"2026-11-06T12:00:01Z","level":"ERROR","service":"billing","message":"Request timeout","duration":1500}
+{"id":3,"timestamp":"2026-11-06T12:00:02Z","level":"INFO","service":"orders","message":"Order created","duration":75}
+{"id":4,"timestamp":"2026-11-06T12:00:03Z","level":"WARN","service":"orders","message":"Slow response","duration":1200}
+{"id":5,"timestamp":"2026-11-06T12:00:04Z","level":"ERROR","service":"billing","message":"Платёж отклонён","duration":40}
+{"id":6,"timestamp":"2026-11-06T12:00:05Z","level":"INFO","service":"orders","message":"Finished","duration":null}
