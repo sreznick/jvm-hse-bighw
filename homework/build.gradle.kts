@@ -19,4 +19,8 @@ tasks.test {
     timeout.set(Duration.ofSeconds(60))
 }
 
-tasks.named<JavaExec>("run") { workingDir(rootProject.projectDir) }
+tasks.named<JavaExec>("run") {
+    workingDir(rootProject.projectDir)
+    // Gradle читает вывод программы как UTF-8, а в Windows JVM по умолчанию пишет его в системной кодировке.
+    jvmArgs("-Dstdout.encoding=UTF-8", "-Dstderr.encoding=UTF-8")
+}
